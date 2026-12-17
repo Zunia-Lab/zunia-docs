@@ -8,7 +8,7 @@ title: Troubleshooting
 
 The extension is not in this browser, or the content script is not allowed on your origin.
 
-- Install Zunia from the [Chrome Web Store](https://chromewebstore.google.com/detail/zunia/ngokakoekdogobjmokipglbcclelgajk), or load a production build (`pnpm build:chrome`, then the unpacked `.output/chrome-mv3`).
+- Install Zunia from the [Chrome Web Store](https://chromewebstore.google.com/detail/zunia/ngokakoekdogobjmokipglbcclelgajk) or [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/zunia-wallet/), or load a production build (`pnpm build:chrome`, then the unpacked `.output/chrome-mv3`).
 - On Safari, allow Zunia on the site. On iPhone and iPad: Settings, Apps, Safari, Extensions, Zunia, **Other Websites**: Allow. On a Mac: Safari Settings, Extensions, Zunia, **Always Allow on Every Website**, with Other Websites set to Allow. The provider only appears on sites Safari allows.
 - On Firefox, if the user withdrew host access in `about:addons`, the provider disappears.
 

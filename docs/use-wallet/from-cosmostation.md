@@ -21,6 +21,7 @@ If the Cosmostation wallet was a hardware device, there is no phrase to type. Le
 Use only these listings.
 
 - Chrome: [Chrome Web Store](https://chromewebstore.google.com/detail/zunia/ngokakoekdogobjmokipglbcclelgajk)
+- Firefox: [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/zunia-wallet/)
 - Safari on Mac: [Mac App Store](https://apps.apple.com/app/zunia/id6816604128?mt=12)
 - iPhone: [App Store](https://apps.apple.com/app/zunia-wallet/id6824444063), the app named Zunia Wallet
 - Android: [Google Play](https://play.google.com/store/apps/details?id=com.zunialab.wallet)

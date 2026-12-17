@@ -14,7 +14,7 @@ pnpm add @zunialab/sdk-react @zunialab/sdk-web
 
 A server that checks sign-in uses `@zunialab/sdk-core`. IBC routes and packet memos are `@zunialab/interchain`.
 
-You also need the Zunia extension. Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/zunia/ngokakoekdogobjmokipglbcclelgajk), or [build it](../use-wallet/extension.md) for another browser. Create a wallet there before you click Connect.
+You also need the Zunia extension. Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/zunia/ngokakoekdogobjmokipglbcclelgajk) or [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/zunia-wallet/), or [build it](../use-wallet/extension.md) for another browser. Create a wallet there before you click Connect.
 
 ## 1. Connect
 
