@@ -4,9 +4,9 @@ title: Install the extension
 
 # Install the extension
 
-On Chrome, install Zunia from the [Chrome Web Store](https://chromewebstore.google.com/detail/zunia/ngokakoekdogobjmokipglbcclelgajk).
+On Chrome, install Zunia from the [Chrome Web Store](https://chromewebstore.google.com/detail/zunia/ngokakoekdogobjmokipglbcclelgajk). On Firefox 140 and later, install it from [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/zunia-wallet/).
 
-Safari on Mac is on the [Mac App Store](https://apps.apple.com/app/zunia/id6816604128?mt=12). Safari on iPhone and iPad is still in review. Firefox is planned. Edge Add-ons has no listing. For a browser without a listing, load a build you made. The extension links zunia-core (built to WebAssembly with Rust and `wasm-bindgen-cli`), zunia-ui and zunia-sdk from checkouts next to it, so build those first:
+Safari on Mac is on the [Mac App Store](https://apps.apple.com/app/zunia/id6816604128?mt=12). Safari on iPhone and iPad is still in review. Edge Add-ons has no listing. For a browser without a listing, load a build you made. The extension links zunia-core (built to WebAssembly with Rust and `wasm-bindgen-cli`), zunia-ui and zunia-sdk from checkouts next to it, so build those first:
 
 ```bash
 git clone https://github.com/Zunia-Lab/zunia-core

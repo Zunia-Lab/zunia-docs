@@ -6,7 +6,7 @@ title: FAQ
 
 ## Is Zunia in the stores?
 
-The extension is on the [Chrome Web Store](https://chromewebstore.google.com/detail/zunia/ngokakoekdogobjmokipglbcclelgajk). Safari on Mac is on the [Mac App Store](https://apps.apple.com/app/zunia/id6816604128?mt=12). The iPhone wallet is on the [App Store](https://apps.apple.com/app/zunia-wallet/id6824444063). Android is on [Google Play](https://play.google.com/store/apps/details?id=com.zunialab.wallet). Safari on iPhone and iPad is still in review. Firefox is planned. See [Install the extension](./use-wallet/extension.md) and [Install the mobile wallet](./use-wallet/mobile.md).
+The extension is on the [Chrome Web Store](https://chromewebstore.google.com/detail/zunia/ngokakoekdogobjmokipglbcclelgajk) and [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/zunia-wallet/). Safari on Mac is on the [Mac App Store](https://apps.apple.com/app/zunia/id6816604128?mt=12). The iPhone wallet is on the [App Store](https://apps.apple.com/app/zunia-wallet/id6824444063). Android is on [Google Play](https://play.google.com/store/apps/details?id=com.zunialab.wallet). Safari on iPhone and iPad is still in review. See [Install the extension](./use-wallet/extension.md) and [Install the mobile wallet](./use-wallet/mobile.md).
 
 ## Can I use the same wallet on desktop and phone?
 
