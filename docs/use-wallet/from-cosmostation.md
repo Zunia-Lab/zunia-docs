@@ -45,6 +45,6 @@ If it matches, the balances and the staking on that address are already there. N
 
 If it does not match, do not send and do not stake. The usual reasons are a missing or extra word, an extra passphrase word, or a later address that Cosmostation derived from the same phrase. Importing the phrase shows the first address of those words. **Add account** creates or restores a different phrase. It does not recreate that later address. See [More accounts](./keys.md#more-accounts).
 
-A second Cosmostation phrase, one with different words, is a separate import. On the extension: account name → **Add account** → **Restore with phrase**. On the phone: **Settings & security** → **Wallets** → **Add account** → **Restore with a recovery phrase**.
+A second Cosmostation phrase, one with different words, is a separate import. On the extension: account name → **Add account** → **Restore with phrase**. On the phone: **Settings & security** → **Accounts** → **Add account** → **Restore with a recovery phrase**.
 
 The same words in the extension and on the phone produce the same first address. Each device keeps its own copy. See [Keys and accounts](./keys.md).
